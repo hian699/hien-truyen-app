@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Native Craft across Android, iOS &amp; iPadOS, and Windows">
+  <defs>
+    <!-- Pearl card surfaces -->
+    <linearGradient id="cardSurface" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9FF"/>
+      <stop offset="55%" stop-color="#F2EBFD"/>
+      <stop offset="100%" stop-color="#EAE1FA"/>
+    </linearGradient>
+
+    <!-- Card rims -->
+    <linearGradient id="rimLilac" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#542F96" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#B8883B" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="rimGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B8883B" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#542F96" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="rimPeach" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A33A18" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#542F96" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <!-- Top pastel ambient glows -->
+    <radialGradient id="glowLilac" cx="50%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#C6AFFF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#F2EBFD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#FFEBB8" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#F2EBFD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPeach" cx="50%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#F7C2A8" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#F2EBFD" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#E5DEF2" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <clipPath id="clip1"><rect x="16" y="14" width="372" height="252" rx="22"/></clipPath>
+    <clipPath id="clip2"><rect x="414" y="14" width="372" height="252" rx="22"/></clipPath>
+    <clipPath id="clip3"><rect x="812" y="14" width="372" height="252" rx="22"/></clipPath>
+  </defs>
+
+  <!-- ==================== CARD 1: ANDROID 9+ ==================== -->
+  <g clip-path="url(#clip1)">
+    <rect x="16" y="14" width="372" height="252" fill="url(#cardSurface)"/>
+    <rect x="16" y="14" width="372" height="165" fill="url(#glowLilac)"/>
+  </g>
+  <rect x="16" y="14" width="372" height="252" rx="22" fill="none" stroke="url(#rimLilac)" stroke-width="1.4"/>
+
+  <!-- Android device mockup (obsidian lacquer screen pops on light card) -->
+  <rect x="148" y="30" width="108" height="136" rx="18" fill="#170E2B" stroke="#542F96" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="157" y="42" width="90" height="84" rx="8" fill="#24193B"/>
+  <rect x="163" y="48" width="42" height="34" rx="4" fill="#462F78"/>
+  <rect x="209" y="48" width="32" height="34" rx="4" fill="#C6AFFF" fill-opacity="0.34"/>
+  <rect x="163" y="86" width="78" height="32" rx="4" fill="#F2A988" fill-opacity="0.28"/>
+  <rect x="169" y="93" width="36" height="4" rx="2" fill="#FFF7FF" fill-opacity="0.68"/>
+  <rect x="169" y="101" width="54" height="4" rx="2" fill="#CEBED4" fill-opacity="0.52"/>
+  <rect x="160" y="131" width="84" height="3" rx="1.5" fill="#33253A"/>
+  <rect x="160" y="131" width="56" height="3" rx="1.5" fill="#F2A988"/>
+  <rect x="156" y="139" width="92" height="18" rx="9" fill="#1B1421" stroke="#D8B36A" stroke-opacity="0.72" stroke-width="1"/>
+  <rect x="165" y="145" width="18" height="6" rx="3" fill="#C6AFFF"/>
+  <circle cx="195" cy="148" r="2.6" fill="#CEBED4" fill-opacity="0.72"/>
+  <circle cx="212" cy="148" r="2.6" fill="#CEBED4" fill-opacity="0.72"/>
+  <circle cx="229" cy="148" r="2.6" fill="#CEBED4" fill-opacity="0.72"/>
+
+  <!-- Side badge pill -->
+  <rect x="268" y="46" width="94" height="24" rx="12" fill="#FFFFFF" stroke="#542F96" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="315" y="61.5" text-anchor="middle" fill="#542F96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="700">ARM64 · x64</text>
+
+  <!-- Card 1 text -->
+  <text x="40" y="202" fill="#1A1426" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700">Android 9+</text>
+  <text x="40" y="226" fill="#3A2D54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500">Sculpted Sơn Mài Khảm Trai lacquer dock</text>
+  <text x="40" y="245" fill="#564B6B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="400">ARM64 phones &amp; x86_64 emulators · Noto Emoji</text>
+
+  <!-- ==================== CARD 2: iOS & iPadOS 17+ ==================== -->
+  <g clip-path="url(#clip2)">
+    <rect x="414" y="14" width="372" height="252" fill="url(#cardSurface)"/>
+    <rect x="414" y="14" width="372" height="165" fill="url(#glowGold)"/>
+  </g>
+  <rect x="414" y="14" width="372" height="252" rx="22" fill="none" stroke="url(#rimGold)" stroke-width="1.4"/>
+
+  <!-- Back iPad silhouette -->
+  <rect x="576" y="40" width="96" height="118" rx="14" fill="#2A1B4A" stroke="#B8883B" stroke-opacity="0.52" stroke-width="1.2"/>
+  <rect x="584" y="50" width="80" height="72" rx="6" fill="#3D2869"/>
+  <rect x="592" y="58" width="64" height="26" rx="4" fill="#C6AFFF" fill-opacity="0.30"/>
+  <rect x="592" y="88" width="64" height="26" rx="4" fill="#E4BF73" fill-opacity="0.28"/>
+
+  <!-- Front iPhone with Liquid Glass chrome -->
+  <rect x="492" y="30" width="102" height="136" rx="18" fill="#170E2B" stroke="#B8883B" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="500" y="38" width="86" height="120" rx="12" fill="#291C45"/>
+  <rect x="506" y="48" width="74" height="58" rx="6" fill="#543891"/>
+  <rect x="512" y="55" width="44" height="6" rx="3" fill="#FFF4D1" fill-opacity="0.80"/>
+  <rect x="512" y="66" width="62" height="32" rx="4" fill="#F2A988" fill-opacity="0.32"/>
+  <!-- Liquid Glass top capsule -->
+  <rect x="506" y="43" width="74" height="14" rx="7" fill="url(#glassGrad)" stroke="#FFFFFF" stroke-opacity="0.68" stroke-width="0.9"/>
+  <circle cx="514" cy="50" r="2.2" fill="#170E2B"/>
+  <circle cx="572" cy="50" r="2.2" fill="#B8883B"/>
+  <!-- Liquid Glass floating bottom tab capsule -->
+  <rect x="503" y="135" width="80" height="18" rx="9" fill="url(#glassGrad)" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1"/>
+  <rect x="509" y="140" width="20" height="8" rx="4" fill="#542F96"/>
+  <circle cx="540" cy="144" r="2.5" fill="#170E2B" fill-opacity="0.65"/>
+  <circle cx="555" cy="144" r="2.5" fill="#170E2B" fill-opacity="0.65"/>
+  <circle cx="570" cy="144" r="2.5" fill="#170E2B" fill-opacity="0.65"/>
+
+  <!-- 120 Hz ProMotion pill -->
+  <rect x="684" y="46" width="80" height="24" rx="12" fill="#FFFFFF" stroke="#B8883B" stroke-opacity="0.52" stroke-width="1"/>
+  <text x="724" y="61.5" text-anchor="middle" fill="#8F6522" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="700">120 Hz</text>
+
+  <!-- Card 2 text -->
+  <text x="438" y="202" fill="#1A1426" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700">iOS &amp; iPadOS 17+</text>
+  <text x="438" y="226" fill="#3A2D54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500">Native Liquid Glass bars &amp; SwiftUI sheets</text>
+  <text x="438" y="245" fill="#564B6B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="400">ProMotion 120 Hz scrolling · iPhone &amp; iPad</text>
+
+  <!-- ==================== CARD 3: WINDOWS 10/11 x64 ==================== -->
+  <g clip-path="url(#clip3)">
+    <rect x="812" y="14" width="372" height="252" fill="url(#cardSurface)"/>
+    <rect x="812" y="14" width="372" height="165" fill="url(#glowPeach)"/>
+  </g>
+  <rect x="812" y="14" width="372" height="252" rx="22" fill="none" stroke="url(#rimPeach)" stroke-width="1.4"/>
+
+  <!-- Desktop reader window mockup -->
+  <rect x="864" y="32" width="268" height="132" rx="12" fill="#170E2B" stroke="#A33A18" stroke-opacity="0.46" stroke-width="1.4"/>
+  <!-- Window titlebar -->
+  <rect x="864" y="32" width="268" height="22" rx="12" fill="#241A36"/>
+  <rect x="864" y="44" width="268" height="10" fill="#241A36"/>
+  <circle cx="878" cy="43" r="3" fill="#F2A988"/>
+  <circle cx="889" cy="43" r="3" fill="#E4BF73"/>
+  <circle cx="900" cy="43" r="3" fill="#C6AFFF"/>
+  <text x="998" y="46.5" text-anchor="middle" fill="#E9DCF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="10" font-weight="600">HienTruyen.exe</text>
+
+  <!-- Twin manga spread inside desktop window -->
+  <rect x="888" y="61" width="106" height="76" rx="5" fill="#271C3E"/>
+  <rect x="1002" y="61" width="106" height="76" rx="5" fill="#31234E"/>
+  <rect x="896" y="69" width="90" height="30" rx="3" fill="#543891"/>
+  <rect x="896" y="104" width="90" height="25" rx="3" fill="#F2A988" fill-opacity="0.28"/>
+  <rect x="1010" y="69" width="90" height="60" rx="3" fill="#C6AFFF" fill-opacity="0.28"/>
+  <rect x="1018" y="79" width="46" height="5" rx="2.5" fill="#FFF7FF" fill-opacity="0.72"/>
+  <rect x="1018" y="89" width="66" height="5" rx="2.5" fill="#CEBED4" fill-opacity="0.52"/>
+
+  <!-- Warm peach progress bar + Portable .exe badge cleanly side-by-side -->
+  <rect x="888" y="145.5" width="136" height="3" rx="1.5" fill="#33253A"/>
+  <rect x="888" y="145.5" width="92" height="3" rx="1.5" fill="#F2A988"/>
+
+  <!-- Portable .exe badge -->
+  <rect x="1036" y="136" width="84" height="22" rx="11" fill="#FFFFFF" stroke="#A33A18" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="1078" y="150.5" text-anchor="middle" fill="#A33A18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="700">Portable .exe</text>
+
+  <!-- Card 3 text -->
+  <text x="836" y="202" fill="#1A1426" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700">Windows 10/11 x64</text>
+  <text x="836" y="226" fill="#3A2D54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500">Single-file portable executable, zero setup</text>
+  <text x="836" y="245" fill="#564B6B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="400">DPAPI encrypted sessions · Native toasts</text>
+</svg>

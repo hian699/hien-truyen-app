@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 28" width="960" height="28" role="presentation">
+  <defs>
+    <linearGradient id="leftLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#542F96" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#542F96" stop-opacity="0.28"/>
+      <stop offset="72%" stop-color="#D97754" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B8883B" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="rightLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B8883B" stop-opacity="0.85"/>
+      <stop offset="28%" stop-color="#D97754" stop-opacity="0.48"/>
+      <stop offset="65%" stop-color="#542F96" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#542F96" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="jewelGold" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#E4BF73"/>
+      <stop offset="50%" stop-color="#B8883B"/>
+      <stop offset="100%" stop-color="#8F6522"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="40" y="13.4" width="406" height="1.2" rx="0.6" fill="url(#leftLine)"/>
+  <rect x="514" y="13.4" width="406" height="1.2" rx="0.6" fill="url(#rightLine)"/>
+
+  <!-- Satellite diamonds -->
+  <path d="M 458 10 L 462 14 L 458 18 L 454 14 Z" fill="#542F96" opacity="0.78"/>
+  <path d="M 502 10 L 506 14 L 502 18 L 498 14 Z" fill="#A33A18" opacity="0.78"/>
+
+  <!-- Central Khảm Trai 4-point gold jewel -->
+  <path d="M 480 4.5 L 483.2 10.8 L 489.5 14 L 483.2 17.2 L 480 23.5 L 476.8 17.2 L 470.5 14 L 476.8 10.8 Z" fill="url(#jewelGold)"/>
+  <circle cx="480" cy="14" r="1.8" fill="#FFF4D1"/>
+</svg>
